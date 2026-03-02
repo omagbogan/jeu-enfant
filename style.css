@@ -1,0 +1,56 @@
+/* Centrer les formes */
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    gap:40px;
+    background:#f2f2f2;
+    cursor: pointer;
+}
+ 
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 90px;
+}
+
+
+
+.cacher{
+    display: none
+}
+
+/* Carré bleu */
+.carre{
+    width:120px;
+    height:120px;
+    background:blue;
+}
+
+
+/* Rectangle jaune */
+.rectangle{
+    width:200px;
+    height:100px;
+    background:yellow;
+}
+
+
+/* Cercle vert */
+.cercle{
+    width:120px;
+    height:120px;
+    background:green;
+    border-radius:50%;
+}
+
+
+/* Triangle rouge */
+.triangle{
+    width:0;
+    height:0;
+    border-left:60px solid transparent;
+    border-right:60px solid transparent;
+    border-bottom:120px solid red;
+}
